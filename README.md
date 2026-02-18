@@ -3,7 +3,7 @@
 A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop with auto authentication support. This server enables AI assistants to manage Gmail through natural language interactions.
 
 ![](https://badge.mcpx.dev?type=server 'MCP Server')
-[![smithery badge](https://smithery.ai/badge/@gongrzhe/server-gmail-autoauth-mcp)](https://smithery.ai/server/@gongrzhe/server-gmail-autoauth-mcp)
+[![smithery badge](https://smithery.ai/badge/@hachiai/mcp-gmail)](https://smithery.ai/server/@hachiai/mcp-gmail)
 
 
 ## Features
@@ -32,10 +32,10 @@ A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop wi
 
 ### Installing via Smithery
 
-To install Gmail AutoAuth for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@gongrzhe/server-gmail-autoauth-mcp):
+To install Gmail AutoAuth for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@hachiai/mcp-gmail):
 
 ```bash
-npx -y @smithery/cli install @gongrzhe/server-gmail-autoauth-mcp --client claude
+npx -y @smithery/cli install @hachiai/mcp-gmail --client claude
 ```
 
 ### Installing Manually
@@ -66,14 +66,14 @@ npx -y @smithery/cli install @gongrzhe/server-gmail-autoauth-mcp --client claude
    mv gcp-oauth.keys.json ~/.gmail-mcp/
 
    # Run authentication from anywhere
-   npx @gongrzhe/server-gmail-autoauth-mcp auth
+   npx @hachiai/mcp-gmail auth
    ```
 
    b. Local Authentication:
    ```bash
    # Place gcp-oauth.keys.json in your current directory
    # The file will be automatically copied to global config
-   npx @gongrzhe/server-gmail-autoauth-mcp auth
+   npx @hachiai/mcp-gmail auth
    ```
 
    The authentication process will:
@@ -95,7 +95,7 @@ npx -y @smithery/cli install @gongrzhe/server-gmail-autoauth-mcp --client claude
     "gmail": {
       "command": "npx",
       "args": [
-        "@gongrzhe/server-gmail-autoauth-mcp"
+        "@hachiai/mcp-gmail"
       ]
     }
   }
@@ -143,24 +143,24 @@ docker run -i --rm \
 For cloud server environments (like n8n), you can specify a custom callback URL during authentication:
 
 ```bash
-npx @gongrzhe/server-gmail-autoauth-mcp auth https://gmail.gongrzhe.com/oauth2callback
+npx @hachiai/mcp-gmail auth https://gmail.hachiai.com/oauth2callback
 ```
 
 #### Setup Instructions for Cloud Environment
 
 1. **Configure Reverse Proxy:**
    - Set up your n8n container to expose a port for authentication
-   - Configure a reverse proxy to forward traffic from your domain (e.g., `gmail.gongrzhe.com`) to this port
+   - Configure a reverse proxy to forward traffic from your domain (e.g., `gmail.hachiai.com`) to this port
 
 2. **DNS Configuration:**
    - Add an A record in your DNS settings to resolve your domain to your cloud server's IP address
 
 3. **Google Cloud Platform Setup:**
-   - In your Google Cloud Console, add your custom domain callback URL (e.g., `https://gmail.gongrzhe.com/oauth2callback`) to the authorized redirect URIs list
+   - In your Google Cloud Console, add your custom domain callback URL (e.g., `https://gmail.hachiai.com/oauth2callback`) to the authorized redirect URIs list
 
 4. **Run Authentication:**
    ```bash
-   npx @gongrzhe/server-gmail-autoauth-mcp auth https://gmail.gongrzhe.com/oauth2callback
+   npx @hachiai/mcp-gmail auth https://gmail.hachiai.com/oauth2callback
    ```
 
 5. **Configure in your application:**
@@ -170,7 +170,7 @@ npx @gongrzhe/server-gmail-autoauth-mcp auth https://gmail.gongrzhe.com/oauth2ca
        "gmail": {
          "command": "npx",
          "args": [
-           "@gongrzhe/server-gmail-autoauth-mcp"
+           "@hachiai/mcp-gmail"
          ]
        }
      }

@@ -1,5 +1,5 @@
 {
-  "name": "@gongrzhe/server-gmail-autoauth-mcp",
+  "name": "@hachiai/mcp-gmail",
   "version": "1.1.11",
   "description": "Gmail MCP server with auto authentication support",
   "type": "module",
@@ -29,16 +29,16 @@
     "claude",
     "auto-auth"
   ],
-  "author": "gongrzhe",
+  "author": "hachiai",
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gongrzhe/server-gmail-autoauth-mcp.git"
+    "url": "git+https://github.com/hachiai/mcp-gmail.git"
   },
   "bugs": {
-    "url": "https://github.com/gongrzhe/server-gmail-autoauth-mcp/issues"
+    "url": "https://github.com/hachiai/mcp-gmail/issues"
   },
-  "homepage": "https://github.com/gongrzhe/server-gmail-autoauth-mcp#readme",
+  "homepage": "https://github.com/hachiai/mcp-gmail#readme",
   "publishConfig": {
     "access": "public"
   },
